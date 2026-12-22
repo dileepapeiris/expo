@@ -1,0 +1,11 @@
+12/22/26 11:01:07 after-fix-launch-1: simctl launch com.dileepapeiris.datepickerminuteinterval (no touches)
+12/22/26 11:01:15 after-fix-launch-1: screenshot after-fix-launch-1.png
+12/22/26 11:02:09 after-fix-launch-2: simctl launch com.dileepapeiris.datepickerminuteinterval (no touches)
+12/22/26 11:02:18 after-fix-launch-2: screenshot after-fix-launch-2.png
+12/22/26 11:03:12 after-fix-launch-3: simctl launch com.dileepapeiris.datepickerminuteinterval (no touches)
+12/22/26 11:03:20 after-fix-launch-3: screenshot after-fix-launch-3.png
+12/22/26 11:04:58 after-fix-user-change: simctl launch (fixed build)
+12/22/26 11:05:05 after-fix-user-change: tap the time picker
+12/22/26 11:05:17 after-fix-user-change: tap minute 15 in the wheel
+12/22/26 11:05:19 after-fix-user-change: tap outside to close the wheel
+12/22/26 11:05:22 after-fix-user-change: screenshot after-fix-user-change.png
