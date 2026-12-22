@@ -1,0 +1,15 @@
+12/22/26 13:04:44 after-1 after launch: state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=64624163, a
+12/22/26 13:05:07 after-1 15 s after play(): state=PlaybackState {state=PLAYING(3), position=14446, buffered position=78648, speed=1.0, upda
+12/22/26 13:05:27 after-1 35 s after play(): state=PlaybackState {state=PLAYING(3), position=34688, buffered position=104880, speed=1.0, upd
+12/22/26 13:05:47 after-2 after launch: state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=64687103, a
+12/22/26 13:06:09 after-2 15 s after play(): state=PlaybackState {state=PLAYING(3), position=14441, buffered position=78648, speed=1.0, upda
+12/22/26 13:06:29 after-2 35 s after play(): state=PlaybackState {state=PLAYING(3), position=34672, buffered position=104880, speed=1.0, upd
+12/22/26 13:08:51 after-normal 8 s after play(): state=PlaybackState {state=PLAYING(3), position=5450, buffered position=78648, speed=1.0, u
+12/22/26 12:34:15 run-1 after launch: state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62794439, act
+12/22/26 12:34:37 run-1 15 s after play(): state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62810578
+12/22/26 12:34:58 run-1 35 s after play(): state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62810578
+12/22/26 12:35:41 run-1-reopen 8 s after play(): state=PlaybackState {state=PLAYING(3), position=5446, buffered position=78648, speed=1.0, u
+12/22/26 12:36:01 run-2 after launch: state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62901046, act
+12/22/26 12:36:24 run-2 15 s after play(): state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62917530
+12/22/26 12:36:44 run-2 35 s after play(): state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=62917530
+12/22/26 12:37:14 run-2-reopen 8 s after play(): state=PlaybackState {state=PLAYING(3), position=5457, buffered position=78648, speed=1.0, u

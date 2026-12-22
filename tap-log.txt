@@ -1,0 +1,58 @@
+12/22/26 12:34:00 run-1: restarted server.js (answers 503 until /recover)
+12/22/26 12:34:00 run-1: force-stop the app
+12/22/26 12:34:01 run-1: launch the app
+12/22/26 12:34:15 screenshot run-1-1-error.png
+12/22/26 12:34:17 tap "1. Recover the server" at (540, 966)
+12/22/26 12:34:20 screenshot run-1-2-recovered.png
+12/22/26 12:34:22 tap "2. playlist.play()" at (540, 1142)
+12/22/26 12:34:37 screenshot run-1-3-play-silent.png
+12/22/26 12:34:58 screenshot run-1-4-still-silent-35s.png
+12/22/26 12:35:01 run-1: saved run-1.mp4
+12/22/26 12:35:03 run-1-reopen: force-stop the app
+12/22/26 12:35:08 run-1-reopen: launch the app
+12/22/26 12:35:31 screenshot run-1-reopen-1-reopened.png
+12/22/26 12:35:33 tap "2. playlist.play()" at (540, 1142)
+12/22/26 12:35:41 screenshot run-1-reopen-2-playing.png
+12/22/26 12:35:45 run-1-reopen: saved run-1-reopen.mp4
+12/22/26 12:35:47 run-2: restarted server.js (answers 503 until /recover)
+12/22/26 12:35:47 run-2: force-stop the app
+12/22/26 12:35:48 run-2: launch the app
+12/22/26 12:36:01 screenshot run-2-1-error.png
+12/22/26 12:36:03 tap "1. Recover the server" at (540, 966)
+12/22/26 12:36:07 screenshot run-2-2-recovered.png
+12/22/26 12:36:09 tap "2. playlist.play()" at (540, 1142)
+12/22/26 12:36:24 screenshot run-2-3-play-silent.png
+12/22/26 12:36:44 screenshot run-2-4-still-silent-35s.png
+12/22/26 12:36:48 run-2: saved run-2.mp4
+12/22/26 12:36:48 run-2-reopen: force-stop the app
+12/22/26 12:36:49 run-2-reopen: launch the app
+12/22/26 12:37:04 screenshot run-2-reopen-1-reopened.png
+12/22/26 12:37:06 tap "2. playlist.play()" at (540, 1142)
+12/22/26 12:37:14 screenshot run-2-reopen-2-playing.png
+12/22/26 12:37:18 run-2-reopen: saved run-2-reopen.mp4
+12/22/26 13:04:29 after-1: restarted server.js (answers 503 until /recover)
+12/22/26 13:04:29 after-1: force-stop the app
+12/22/26 13:04:31 after-1: launch the app
+12/22/26 13:04:44 screenshot after-1-1-error.png
+12/22/26 13:04:46 tap "1. Recover the server" at (540, 966)
+12/22/26 13:04:49 screenshot after-1-2-recovered.png
+12/22/26 13:04:51 tap "2. playlist.play()" at (540, 1142)
+12/22/26 13:05:07 screenshot after-1-3-play-silent.png
+12/22/26 13:05:27 screenshot after-1-4-still-silent-35s.png
+12/22/26 13:05:30 after-1: saved after-1.mp4
+12/22/26 13:05:32 after-2: restarted server.js (answers 503 until /recover)
+12/22/26 13:05:32 after-2: force-stop the app
+12/22/26 13:05:33 after-2: launch the app
+12/22/26 13:05:47 screenshot after-2-1-error.png
+12/22/26 13:05:49 tap "1. Recover the server" at (540, 966)
+12/22/26 13:05:52 screenshot after-2-2-recovered.png
+12/22/26 13:05:54 tap "2. playlist.play()" at (540, 1142)
+12/22/26 13:06:09 screenshot after-2-3-play-silent.png
+12/22/26 13:06:29 screenshot after-2-4-still-silent-35s.png
+12/22/26 13:06:32 after-2: saved after-2.mp4
+12/22/26 13:06:49 after-normal: force-stop the app
+12/22/26 13:06:53 after-normal: launch the app
+12/22/26 13:08:40 screenshot after-normal-1-reopened.png
+12/22/26 13:08:42 tap "2. playlist.play()" at (540, 1142)
+12/22/26 13:08:51 screenshot after-normal-2-playing.png
+12/22/26 13:08:54 after-normal: saved after-normal.mp4
