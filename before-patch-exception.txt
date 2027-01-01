@@ -1,0 +1,25 @@
+*** Terminating app due to uncaught exception 'CNPropertyNotFetchedException', reason: 'A property was not requested when contact was fetched.'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x00000001804c3dec __exceptionPreprocess + 172
+	1   libobjc.A.dylib                     0x0000000180063438 objc_exception_throw + 72
+	2   CoreFoundation                      0x00000001804c3cfc -[NSException initWithCoder:] + 0
+	3   Contacts                            0x000000018d881324 -[CNMutableContact setBirthday:] + 216
+	4   ExpoContacts                        0x000000010129f6f8 $s12ExpoContacts14BirthdayMapperV5apply_2toyAA15ContactDateNextVSg_So09CNMutableG0CtKF + 304
+	5   ExpoContacts                        0x000000010129f968 $s12ExpoContacts14BirthdayMapperVAA08PropertyD0A2aDP5apply_2toy4TDtoQz_So16CNMutableContactCtKFTW + 40
+	6   ExpoContacts                        0x0000000101254228 $s12ExpoContacts14ContactPatcherC5apply33_F976AD9DD2DE40CD29BF62C25D992FB5LL5patch2to6mappery0A11ModulesCore16ValueOrUndefinedOy4TDtoQzG_So09CNMutableC0CzxtKAA14PropertyMapperRzAI11AnyArgumentAMR	7   ExpoContacts                        0x0000000101252cc0 $s12ExpoContacts14ContactPatcherC5apply5patch2toyAA05PatchC6RecordV_So09CNMutableC0CztKF + 4640
+	8   ExpoContacts                        0x000000010124a1bc $s12ExpoContacts11ContactNextC5patchyyAA05PatchC6RecordVKF + 348
+	9   ExpoContacts                        0x00000001012623d8 $s12ExpoContacts0B10NextModuleC10definition0A11ModulesCore0D10DefinitionCyFSayAE08AnyClassH7Element_pGyXEfU2_yAA07ContactC0C_AA05PatchL6RecordVtKcfU2_ + 88
+	10  ExpoModulesCore                     0x0000000101e49f70 $sq_q0_q0_Qp_QSixs5Error_pIegnprzo_q__q0_q0_QptxsAA_pIegnrzo_Rv0_15ExpoModulesCore11AnyArgumentR_AbCR0_r1_lTR + 696
+	11  ExpoModulesCore                     0x0000000101e4a078 $sq_q0_q0_Qp_QSixs5Error_pIegnprzo_q__q0_q0_QptxsAA_pIegnrzo_Rv0_15ExpoModulesCore11AnyArgumentR_AbCR0_r1_lTRTA + 80
+	12  ExpoModulesCore                     0x0000000101ef3408 $s15ExpoModulesCore23AsyncFunctionDefinitionC4call_4this9arguments8callbackyAA10AppContextC_0aB3JSI15JavaScriptValueVAJ0nO12ValuesBufferVnys6ResultOyAlA9ExceptionCGnYbctFyycfU1_Tf2innnn_n + 656
+	13  ExpoModulesCore                     0x0000000101ef425c $s15ExpoModulesCore23AsyncFunctionDefinitionC33dispatchOnQueueUntilViewRegisters33_1D93B7F7D9B504FBC062556F1F849551LL10appContext9arguments5queue10retryCount_yAA03AppV0C_SayypGSo03OS_g1_X0CSiyyct	14  ExpoModulesCore                     0x0000000101e51ca4 $sIegh_IeyBh_TR + 48
+	15  libdispatch.dylib                   0x00000001801866a0 _dispatch_call_block_and_release + 24
+	16  libdispatch.dylib                   0x00000001801a0e98 _dispatch_client_callout + 12
+	17  libdispatch.dylib                   0x000000018018f724 _dispatch_lane_serial_drain + 984
+	18  libdispatch.dylib                   0x00000001801901e8 _dispatch_lane_invoke + 396
+	19  libdispatch.dylib                   0x000000018019aec0 _dispatch_root_queue_drain_deferred_wlh + 288
+	20  libdispatch.dylib                   0x000000018019a608 _dispatch_workloop_worker_thread + 692
+	21  libsystem_pthread.dylib             0x0000000100cc6c60 _pthread_wqthread + 288
+	22  libsystem_pthread.dylib             0x0000000100cc5a60 start_wqthread + 8
+)

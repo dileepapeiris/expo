@@ -1,0 +1,13 @@
+Simulator Contacts database after two runs of cases 1-4 on iOS 26.5 (iPhone 17 Pro, 01/01/27)
+sqlite3 AddressBook.sqlitedb "select ROWID, First, Last, quote(Birthday), quote(AlternateBirthday) from ABPerson where ROWID > 9"
+
+ROWID  First     Last    Birthday  AlternateBirthday
+-----  ------  --------  --------  -----------------
+   10  Create  Birthday  NULL      NULL
+   11  Create  Buddhist  NULL      NULL
+   12  Update  Birthday  NULL      NULL
+   13  Patch   Birthday  NULL      NULL
+   14  Create  Birthday  NULL      NULL
+   15  Create  Buddhist  NULL      NULL
+   16  Update  Birthday  NULL      NULL
+   17  Patch   Birthday  NULL      NULL

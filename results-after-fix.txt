@@ -1,0 +1,5 @@
+JS results with the fix (iOS 26.5, iPhone 17 Pro, 01/01/27):
+  Contact.create({ birthday }) [{"label":"birthday","expected":{"year":1990,"month":5,"day":15},"actual":{"day":15,"year":1990,"month":5}},{"label":"dates[0] (control)","expected":{"year":2015,"month":8,"day":20},"actual":{"day":20,"year":2015,"month":8}}]
+  Contact.create({ nonGregorianBirthday }) [{"label":"nonGregorianBirthday","expected":{"year":2533,"month":5,"day":15,"calendar":"buddhist"},"actual":{"month":5,"day":15,"calendar":"buddhist","year":2533}}]
+  contact.update({ birthday }) [{"label":"birthday","expected":{"year":1990,"month":5,"day":15},"actual":{"month":5,"day":15,"year":1990}}]
+  contact.patch({ birthday }) [{"label":"birthday","expected":{"year":1990,"month":5,"day":15},"actual":{"month":5,"day":15,"year":1990}}]

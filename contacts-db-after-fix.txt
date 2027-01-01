@@ -1,0 +1,6 @@
+ROWID  First     Last         Birthday           AlternateBirthday
+-----  ------  --------  -------------------  -----------------------
+   25  Patch   Birthday  '-335534400.000000'  NULL
+   24  Update  Birthday  '-335534400.000000'  NULL
+   23  Create  Buddhist  NULL                 'buddhist,0,,2533,5,15'
+   22  Create  Birthday  '-335534400.0'       NULL
